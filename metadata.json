@@ -1,0 +1,6 @@
+{
+  "name": "HandTouch Massage & Spa",
+  "description": "Layanan pijat dan spa panggilan profesional 24 jam untuk pria dan wanita. Tersedia Body Massage, Massage Lulur, Totok Wajah, Deep Tissue Massage, dan Swedish Massage. Pesan langsung via WhatsApp 0818-0942-7819.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
